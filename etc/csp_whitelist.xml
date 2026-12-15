@@ -16,5 +16,10 @@
                 <value id="subscribepro" type="host">*.subscribepro.com</value>
             </values>
         </policy>
+        <policy id="frame-src">
+            <values>
+                <value id="vault-subscribepro-frame" type="host">vault.subscribepro.com</value>
+            </values>
+        </policy>
     </policies>
 </csp_whitelist>
